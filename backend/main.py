@@ -28,6 +28,7 @@ def read_root():
 @app.get("/svc/api/status")
 def get_status():
     return {
+        "message": "Rhys Analytics | From Development Branch v1",
         "service": "backend",
         "framework": "fastapi",
         "mountedAt": "/svc/api",
